@@ -1,0 +1,20 @@
+{
+  "@@locale": "hi",
+  "appName": "B2B खरीदार",
+  "welcome": "स्वागत है",
+  "login": "लॉगिन",
+  "logout": "लॉगआउट",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "forgotPassword": "पासवर्ड भूल गए?",
+  "dontHaveAccount": "खाता नहीं है?",
+  "signUp": "साइन अप करें",
+  "search": "खोजें",
+  "categories": "श्रेणियाँ",
+  "products": "उत्पाद",
+  "sellers": "विक्रेता",
+  "enquiries": "पूछताछ",
+  "chat": "चैट",
+  "profile": "प्रोफ़ाइल",
+  "settings": "सेटिंग्स"
+}

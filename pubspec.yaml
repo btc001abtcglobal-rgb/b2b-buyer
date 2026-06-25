@@ -1,0 +1,140 @@
+name: b2b_buyer
+description: A comprehensive B2B buyer application built with Flutter and Clean Architecture
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Networking
+  dio: ^5.4.0
+  connectivity_plus: ^5.0.2
+  pretty_dio_logger: ^1.3.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+  equatable: ^2.0.5
+
+  # Code Generation
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # UI Components
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  lottie: ^3.0.0
+  carousel_slider: ^4.2.1
+  smooth_page_indicator: ^1.1.0
+  flutter_rating_bar: ^4.0.1
+  badges: ^3.1.2
+  pull_to_refresh: ^2.0.0
+
+  # Forms & Validation
+  # flutter_form_builder: ^9.1.1
+  # form_builder_validators: ^9.1.0
+
+  # Date & Time
+  # intl is provided by flutter_localizations
+  timeago: ^3.6.0
+
+  # File Handling
+  image_picker: ^1.0.7
+  # file_picker: ^6.1.1  # Commented out to avoid desktop warnings - uncomment when needed
+  path_provider: ^2.1.2
+  permission_handler: ^11.2.0
+
+  # Firebase (Optional - for push notifications, analytics, crashlytics)
+  # firebase_core: ^2.24.2
+  # firebase_messaging: ^14.7.9
+  # firebase_analytics: ^10.8.0
+  # firebase_crashlytics: ^3.4.9
+
+  # Notifications
+  flutter_local_notifications: ^16.3.2
+
+  # URL Launcher
+  url_launcher: ^6.2.4
+
+  # WebView
+  webview_flutter: ^4.5.0
+
+  # QR Code
+  qr_flutter: ^4.1.0
+  qr_code_scanner: ^1.0.1
+
+  # Maps (Optional)
+  # google_maps_flutter: ^2.5.3
+  # geolocator: ^11.0.0
+
+  # Utilities
+  uuid: ^4.3.3
+  logger: ^2.0.2+1
+  device_info_plus: ^9.1.1
+  package_info_plus: ^5.0.1
+  share_plus: ^7.2.2
+
+  # Localization
+  flutter_gen: ^5.4.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^3.0.1
+  very_good_analysis: ^5.1.0
+
+  # Code Generation
+  build_runner: ^2.4.8
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.9
+  hive_generator: ^2.0.1
+
+  # Testing
+  mockito: ^5.4.4
+  bloc_test: ^9.1.5
+  mocktail: ^1.0.3
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  # Assets
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - assets/animations/
+  #   - assets/fonts/
+
+  # Fonts
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
